@@ -1,4 +1,6 @@
-# Just Some Fries
+# AET 312 — 3D Game Final Project
+
+## Just Some Fries
 
 **How far would you go for some fries?**
 
@@ -27,4 +29,4 @@ These controls are verified against `ProjectSettings/InputManager.asset`, `Playe
 - `Packages/`: package manifest and dependency lock file
 - `ProjectSettings/`: Unity project configuration
 
-Generated caches, editor backups, distributable asset archives, and exported game builds are excluded. Download playable builds from itch.io.
+Generated caches, editor backups, asset package archives, and exported game builds are excluded.
