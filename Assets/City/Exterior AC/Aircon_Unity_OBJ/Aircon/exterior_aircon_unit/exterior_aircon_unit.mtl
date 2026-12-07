@@ -1,0 +1,20 @@
+newmtl exterior_aircon_unit_01
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+Ns 20
+d 1
+illum 2
+map_Kd exterior_aircon_unit_01_BaseColor.jpg
+map_Bump exterior_aircon_unit_01_Normal.jpg
+
+newmtl exterior_aircon_unit_02
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+Ns 20
+d 1
+illum 2
+map_Kd exterior_aircon_unit_02_BaseColor.jpg
+map_Bump exterior_aircon_unit_02_Normal.jpg
+
